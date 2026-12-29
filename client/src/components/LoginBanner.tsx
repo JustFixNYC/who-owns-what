@@ -14,8 +14,7 @@ export const LoginBanner = withI18n()((props: withI18nProps) => {
       <div className={"App__banner " + (!isBannerOpen ? "d-hide" : "")}>
         <div className="content">
           <Trans render="p">
-            Starting September 3, Who Owns What will use a one-time passcode instead of a password
-            to log in.{" "}
+            Use the code or link we email you to sign up or log in. No password required.{" "}
             <button
               type="button"
               onClick={() => setLearnMoreModalOpen(true)}
