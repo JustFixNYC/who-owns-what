@@ -2250,8 +2250,8 @@ msgstr "Source code"
 #~ msgstr "Starting September 3, Who Owns What now uses one-time passcodes for a seamless login."
 
 #: src/components/LoginBanner.tsx:12
-msgid "Starting September 3, Who Owns What will use a one-time passcode instead of a password to log in. <0>Learn more</0>"
-msgstr "Starting September 3, Who Owns What will use a one-time passcode instead of a password to log in. <0>Learn more</0>"
+msgid "Use the code or link we email you to sign up or log in. No password required. <0>Learn more</0>"
+msgstr "Use the code or link we email you to sign up or log in. No password required. <0>Learn more</0>"
 
 #: src/components/PortfolioTable.tsx:576
 msgid "Starts {year}"

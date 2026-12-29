@@ -2255,8 +2255,8 @@ msgstr "Código fuente"
 #~ msgstr "Starting September 3, Who Owns What now uses one-time passcodes for a seamless login."
 
 #: src/components/LoginBanner.tsx:12
-msgid "Starting September 3, Who Owns What will use a one-time passcode instead of a password to log in. <0>Learn more</0>"
-msgstr "A partir del 3 de septiembre, «Who Owns What» usará un código de acceso único en lugar de una contraseña para iniciar sesión. <0>Más información</0>"
+msgid "Use the code or link we email you to sign up or log in. No password required. <0>Learn more</0>"
+msgstr "Usa el código o el enlace que te enviamos por correo electrónico para registrarte o iniciar sesión. No necesitas contraseña. <0>Más información</0>"
 
 #: src/components/PortfolioTable.tsx:576
 msgid "Starts {year}"
